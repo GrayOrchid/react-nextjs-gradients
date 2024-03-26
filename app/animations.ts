@@ -3,7 +3,7 @@ export const listVariants = {
         opacity: 1,
         y: 0,
         transition: {
-            delay: i * .2,
+            delay: i * .1,
             type: 'spring'
         }
     }),

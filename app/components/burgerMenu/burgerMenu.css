@@ -1,0 +1,87 @@
+
+.burger-menu__open {
+    width: 30px; 
+    height: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    transition:.2s;
+    border-radius:10px;
+    padding:10px;
+    position:fixed;
+    z-index:12;
+    margin:1rem
+}
+.burger-menu__open:hover{
+    transform:scale(1.5)
+}
+
+
+.burger-menu__open-item {
+    width: 100%;
+    height: 3px; 
+    background-color: #000;
+    transition: all 0.3s ease;
+}
+.burger-menu__open-item.--hidden {
+    opacity: 0;
+}
+
+.--deg-45 {
+    transform: rotate(-45deg) translateY(12px);
+}
+
+.--deg45 {
+    transform: rotate(45deg) translateY(-12px);
+}
+ .burger-menu{
+    height:100vh;
+    width:100%;
+    margin:0;
+    position:fixed;
+    z-index:11
+}
+
+ .burger-menu__content{
+    height: 100%;
+    position:absolute;
+    background:white;
+    width:15%;
+}
+
+
+.burger-menu__nav {
+    margin: 100px 1rem;; 
+    width:100%;
+}
+
+.burger-menu__nav-list{
+    display:flex;
+    flex-flow:column;
+    gap:10px 0px;
+}
+.burger-menu__nav-list-item-link{
+    font-size:25px;
+    color:grey;
+    transition:.2s;
+}
+.burger-menu__nav-list-item-link:hover{
+    color:black;
+    transform:translateY(112)
+}
+
+.burger-menu__contacts-list{
+    margin-top:50px;
+    display:flex;
+    gap:0 25px;
+}
+.burger-menu__contacts-list-link{
+    font-size:30px;
+}
+
+@media screen and (max-width: 800px) {
+    .burger-menu__content{
+        width:100%;
+    }
+}

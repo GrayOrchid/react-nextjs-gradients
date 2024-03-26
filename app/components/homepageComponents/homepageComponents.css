@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,900;1,900&family=Nanum+Brush+Script&family=Pacifico&family=Roboto:ital,wght@0,400;1,900&display=swap');
+
+.homepage-text{
+    width:100%;
+    display:flex;
+    flex-flow:column;
+    text-align:center;
+    margin-top:100px;
+}
+.homepage-text__title{
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color:transparent;
+    color: transparent; 
+    font-family: "Pacifico", cursive;
+    font-weight: 900;
+    animation:flow 5s ease-in-out infinite;
+    background-size:300%;
+    font-size: calc((1vw + 1vh) * 3);
+    width:100%;
+}
+
+@keyframes flow {
+    0%{
+        background-position:0 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0 50%;
+    }
+}
+

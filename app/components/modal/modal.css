@@ -1,0 +1,22 @@
+.modal{
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    position:fixed;
+    background:black;
+    display:flex;
+    flex-flow:column;
+    align-items:center;
+    justify-content:center;
+    background: rgba(255, 255, 255, 0.5);
+    background:#ECF0F3;
+    font-size: calc((1vw + 1vh) * .8)
+}
+.modal__body{
+    background:white;
+    border-radius: 10px;
+    background: #fdfcfc;
+    box-shadow:  5px 3px 3px #959595,
+                 -5px -3px 3px #ffffff;
+}   

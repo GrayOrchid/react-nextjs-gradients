@@ -1,0 +1,93 @@
+.gradient-page-btns {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.gradient-page-btns__icon{
+        cursor:pointer;
+}
+.gradient-page-btns__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    width: 140px;
+    padding: 8px;
+    border-radius: 50px;
+    box-shadow: 3px 3px 5px #666;
+    margin-top: 60px;
+}
+
+.css-code{
+    color: green;
+    display: flex;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 500;
+  }
+
+.css-code__title{
+    font-size:30px;
+    margin-bottom:5px;
+    color:grey;
+    text-align:center;
+}
+.css-code__content {
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.css-code__item {
+    display: flex;
+    margin-bottom:10px;
+}
+
+.__2aa198 {
+    color: #2aa198;
+}
+
+.__476da5 {
+    color: #476da5;
+}
+
+.__a811da {
+    color: #a811da;
+}
+
+.__ffa751 {
+    color: #ffa751;
+}
+
+
+.css-code__content-copy-btn{
+    cursor: pointer;
+    border:1px black solid;
+    justify-content:center;
+    padding:5px;
+    border-radius:50px;
+    display:flex;
+    align-items:center;
+    gap:0 10px;
+    margin-top:25px;
+}
+.circular-slider{
+    width:100%;
+    height:100;;
+    display:flex;
+    align-items:center;
+    flex-flow:column;
+    height:100vh;
+    margin-top:110px;
+}
+.circular-slider__deg{
+    -webkit-background-clip: text; 
+    text-shadow: 0 2px 0 0px hsl(330, 100%, 25%),
+    0 3px 2px 0px hsla(330, 100%, 15%, 0.5),
+    0 3px 0 3px hsl(350, 100%, 50%),
+    0 5px 0 3px hsl(350, 100%, 25%),
+    0 6px 2px 3px hsla(350, 100%, 15%, 0.5);
+    font-family: "Pacifico", cursive;
+    color:white;
+    font-weight:200;
+    font-size:50px;
+}
+

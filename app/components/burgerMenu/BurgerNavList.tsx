@@ -6,8 +6,6 @@ import { listVariants } from '@/app/animations'
 
 
 export default function BurgerNavList() {
-
-
     const navItems: Navigation[] = [
         {
             text: 'На главную',
@@ -17,10 +15,10 @@ export default function BurgerNavList() {
             text: 'Избранное',
             link: '/favorites',
         },
-        {
-            text: 'О нас',
-            link: '/',
-        },
+        // {
+        //     text: 'О нас',
+        //     link: '/',
+        // },
     ]
 
     return (

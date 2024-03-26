@@ -8,7 +8,7 @@ export default function BurgerNavMenuContacts() {
     const contacts: Contacts[] = [
         {
             item: <FaGithub />,
-            link: 'dsdsd'
+            link: 'https://github.com/GrayOrchid'
         },
         {
             item: <FaTelegram />,

@@ -13,10 +13,10 @@ export default function BurgerMenuContent({ show }: BurgerMenuProps) {
             {show && (
                 <motion.div className='burger-menu__content'
                     onClick={(e) => e.stopPropagation()}
-                    initial={{ x: -100, opacity: 0 }}
+                    initial={{ x: -100, }}
                     animate={{ x: 0, opacity: 1 }}
                     transition={{ duration: .4 }}
-                    exit={{ x: -100 }}
+                    exit={{ x: -100, opacity: 0 }}
                 >
                     <nav className='burger-menu__nav'>
                         <BurgerNavList />

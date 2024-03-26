@@ -11,7 +11,7 @@ interface GradientsProps {
 }
 
 export default function GradientsList({ gradients }: GradientsProps) {
-    const count = usePagination({ propCount: 25 })
+    const count = usePagination({ propCount: 24 })
     return (
         <div className="gradients">
             <div className="gradients__content">

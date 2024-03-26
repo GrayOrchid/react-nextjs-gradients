@@ -26,8 +26,7 @@ export default function GradientCard({ gradient }: GradientProps) {
       animate={{ scale: 1 }}
       initial={{ scale: 0 }}
       transition={{
-        duration: .2,
-        type: 'tween'
+        duration: .1,
       }}
       exit={{ opacity: 0, scale: 0 }}
     >

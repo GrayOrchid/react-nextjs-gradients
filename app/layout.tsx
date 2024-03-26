@@ -3,7 +3,6 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import ReduxProvider from "./Provider";
 import SnackBar from "./components/snackBar/SnackBar";
-import Header from "./components/header/Header";
 import BurgerMenu from "./components/burgerMenu/BurgerMenu";
 
 

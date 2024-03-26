@@ -7,7 +7,7 @@ import { useState } from 'react';
 import GradientPageBtns from '@/app/components/gradientPageComponentsTwo/GradientPageBtns';
 import GradientPageCircularInput from '@/app/components/gradientPageComponentsTwo/GradientPageCircularInputs';
 
-export default function page() {
+export default function GradientPage() {
     const router = useParams()
     const [deg, setDeg] = useState<any>(0)
     const [showCircularInput, setShowCircularInput] = useState<boolean>(true)

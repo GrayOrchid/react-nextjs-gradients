@@ -9,6 +9,7 @@ export default function BurgerMenu() {
     const [show, setShow] = useState<boolean>(false)
 
     const DOMbody = typeof window !== 'undefined' ? document.querySelector('body') : null;
+
     useEffect(() => {
         show ? DOMbody?.classList.add('--remove-scroll') : DOMbody?.classList.remove('--remove-scroll')
     }, [show])

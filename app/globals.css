@@ -35,7 +35,7 @@ body{
   display:flex;
   justify-content:center;
   flex-flow:column;
-  margin: 0 auto; 
+
 }
 .--remove-scroll{
   overflow:hidden;

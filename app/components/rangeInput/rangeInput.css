@@ -1,0 +1,58 @@
+.range-input {
+  -webkit-appearance: none; /* Убираем стандартный вид в WebKit */
+  width: 100%;
+  height: 8px; /* Высота дорожки */
+  background: #e0e0e0; /* Цвет дорожки по умолчанию */
+  border-radius: 4px;
+  outline: none; /* Убираем стандартную обводку */
+  transition: background 0.2s ease-in-out; /* Плавный переход цвета */
+}
+
+/* Стилизация дорожки в Firefox */
+.range-input::-moz-range-track {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+}
+
+/* Стилизация ползунка (thumb) в WebKit (Chrome, Safari) */
+.range-input::-webkit-slider-thumb {
+  -webkit-appearance: none; /* Убираем стандартный вид */
+  width: 20px; /* Ширина ползунка */
+  height: 20px; /* Высота ползунка */
+  background: #007bff; /* Цвет ползунка */
+  cursor: pointer;
+  border-radius: 50%; /* Делаем его круглым */
+  border: 2px solid #ffffff; /* Белая обводка */
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2); /* Тень */
+  margin-top: -6px; /* Корректируем положение, чтобы центрировать его по вертикали */
+  transition: background 0.2s ease-in-out;
+}
+
+/* Стилизация ползунка (thumb) в Firefox */
+.range-input::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #007bff;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Эффект при наведении на ползунок */
+.range-input:hover::-webkit-slider-thumb,
+.range-input:focus::-webkit-slider-thumb {
+  background: #0056b3; /* Цвет при наведении */
+}
+
+.range-input:hover::-moz-range-thumb,
+.range-input:focus::-moz-range-thumb {
+  background: #0056b3;
+}
+
+/* Стилизация дорожки, когда ползунок находится в фокусе (для доступности) */
+.range-input:focus {
+  box-shadow: 0 0 0 2px #007bff;
+}

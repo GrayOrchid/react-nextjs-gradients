@@ -1,22 +1,23 @@
 'use client'
-import { Gradient } from '@/app/interfaces';
-import { addToFavoriteList, copyText, removeGradient } from '@/redux/slices/gradientSlice';
+import { addToFavoriteList, copyText, gradients, removeGradient } from '@/redux/slices/gradientSlice';
 import { FaArrowRotateLeft, FaArrowRotateRight, FaHeart, FaCopy, FaX } from "react-icons/fa6";
 import { useDispatch } from 'react-redux'
 import { useCheckIsAdded } from '@/hooks/useCheckIsAdded';
+import { Gradient } from '@/app/interfaces';
 
 
 interface GradientBtnsProps {
     deg: any,
     setDeg: Function
-    gradient: Gradient
+    gradientName: string,
+    gradient: Gradient,
+    colors: any
 }
 
-export default function GradientBtns({ deg, gradient, setDeg }: GradientBtnsProps) {
-    const { name, colors } = gradient
+export default function GradientBtns({ deg, gradient, setDeg, colors }: GradientBtnsProps) {
     const dispatch = useDispatch()
     const isAdded = useCheckIsAdded({ gradient });
-
+    const { name } = gradient
     return (
         <div className='gradients__card-btns'>
             <div className="gradients__card-btns-row">
@@ -30,7 +31,7 @@ export default function GradientBtns({ deg, gradient, setDeg }: GradientBtnsProp
                     <FaHeart className='gradients__card-btn' onClick={() => dispatch(addToFavoriteList(gradient))} />
                 }
                 <FaCopy className='gradients__card-btn' onClick={() => dispatch(copyText(`
-                                background:${colors[0]};
+                                background:${gradient.colors[0].color};
                                 background: linear-gradient(${deg}deg,${colors});
                                 background: -webkit-linear-gradient(${deg}deg,${colors});
                `))} />

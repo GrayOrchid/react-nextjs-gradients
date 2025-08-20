@@ -11,10 +11,15 @@ export default function BurgerNavList() {
             text: 'На главную',
             link: '/',
         },
+                {
+            text: 'Создать гредиент',
+            link: '/create-gradient',
+        },
         {
             text: 'Избранное',
             link: '/favorites',
         },
+       
         // {
         //     text: 'О нас',
         //     link: '/',

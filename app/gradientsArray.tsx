@@ -1,1537 +1,4768 @@
-import { Gradient } from "./interfaces"
-
-
-const gradientsArray: Gradient[] = [
+const newGradientsArray = [
   {
     name: "Omolon",
-    colors: ["#091E3A", "#2F80ED", "#2D9EE0"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#091E3A",
+      },
+      {
+        color: "#2F80ED",
+      },
+      {
+        color: "#2D9EE0",
+      },
+    ],
   },
   {
     name: "Farhan",
-    colors: ["#9400D3", "#4B0082"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#9400D3",
+      },
+      {
+        color: "#4B0082",
+      },
+    ],
   },
   {
     name: "Purple",
-    colors: ["#c84e89", "#F15F79"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#c84e89",
+      },
+      {
+        color: "#F15F79",
+      },
+    ],
   },
   {
     name: "Ibtesam",
-    colors: ["#00F5A0", "#00D9F5"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#00F5A0",
+      },
+      {
+        color: "#00D9F5",
+      },
+    ],
   },
   {
     name: "Radioactive Heat",
-    colors: ["#F7941E", "#72C6EF", "#00A651"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F7941E",
+      },
+      {
+        color: "#72C6EF",
+      },
+      {
+        color: "#00A651",
+      },
+    ],
   },
   {
     name: "The Sky And The Sea",
-    colors: ["#F7941E", "#004E8F"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F7941E",
+      },
+      {
+        color: "#004E8F",
+      },
+    ],
   },
   {
     name: "From Ice To Fire",
-    colors: ["#72C6EF", "#004E8F"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#72C6EF",
+      },
+      {
+        color: "#004E8F",
+      },
+    ],
   },
-
   {
     name: "Blue & Orange",
-    colors: ["#FD8112", "#0085CA"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#FD8112",
+      },
+      {
+        color: "#0085CA",
+      },
+    ],
   },
   {
     name: "Purple Dream",
-    colors: ["#bf5ae0", "#a811da"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#bf5ae0",
+      },
+      {
+        color: "#a811da",
+      },
+    ],
   },
   {
     name: "Blu",
-    colors: ["#00416A", "#E4E5E6"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00416A",
+      },
+      {
+        color: "#E4E5E6",
+      },
+    ],
   },
   {
     name: "Summer Breeze",
-    colors: ["#fbed96", "#abecd6"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#fbed96",
+      },
+      {
+        color: "#abecd6",
+      },
+    ],
   },
   {
     name: "Ver",
-    colors: ["#FFE000", "#799F0C"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#FFE000",
+      },
+      {
+        color: "#799F0C",
+      },
+    ],
   },
   {
     name: "Ver Black",
-    colors: ["#F7F8F8", "#ACBB78"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#F7F8F8",
+      },
+      {
+        color: "#ACBB78",
+      },
+    ],
   },
   {
     name: "Combi",
-    colors: ["#00416A", "#799F0C", "#FFE000"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00416A",
+      },
+      {
+        color: "#799F0C",
+      },
+      {
+        color: "#FFE000",
+      },
+    ],
   },
   {
     name: "Anwar",
-    colors: ["#334d50", "#cbcaa5"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#334d50",
+      },
+      {
+        color: "#cbcaa5",
+      },
+    ],
   },
   {
     name: "Bluelagoo",
-    colors: ["#0052D4", "#4364F7", "#6FB1FC"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0052D4",
+      },
+      {
+        color: "#4364F7",
+      },
+      {
+        color: "#6FB1FC",
+      },
+    ],
   },
   {
     name: "Lunada",
-    colors: ["#5433FF", "#20BDFF", "#A5FECB"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#5433FF",
+      },
+      {
+        color: "#20BDFF",
+      },
+      {
+        color: "#A5FECB",
+      },
+    ],
   },
   {
     name: "Reaqua",
-    colors: ["#799F0C", "#ACBB78"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#799F0C",
+      },
+      {
+        color: "#ACBB78",
+      },
+    ],
   },
   {
     name: "Mango",
-    colors: ["#ffe259", "#ffa751"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#ffe259",
+      },
+      {
+        color: "#ffa751",
+      },
+    ],
   },
   {
     name: "Bupe",
-    colors: ["#00416A", "#E4E5E6"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00416A",
+      },
+      {
+        color: "#E4E5E6",
+      },
+    ],
   },
   {
     name: "Rea",
-    colors: ["#FFE000", "#799F0C"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#FFE000",
+      },
+      {
+        color: "#799F0C",
+      },
+    ],
   },
   {
     name: "Windy",
-    colors: ["#acb6e5", "#86fde8"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#acb6e5",
+      },
+      {
+        color: "#86fde8",
+      },
+    ],
   },
   {
     name: "Royal Blue",
-    colors: ["#536976", "#292E49"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#536976",
+      },
+      {
+        color: "#292E49",
+      },
+    ],
   },
   {
     name: "Royal Blue + Petrol",
-    colors: ["#BBD2C5", "#536976", "#292E49"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#BBD2C5",
+      },
+      {
+        color: "#536976",
+      },
+      {
+        color: "#292E49",
+      },
+    ],
   },
   {
     name: "Copper",
-    colors: ["#B79891", "#94716B"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#B79891",
+      },
+      {
+        color: "#94716B",
+      },
+    ],
   },
   {
     name: "Anamnisar",
-    colors: ["#9796f0", "#fbc7d4"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#9796f0",
+      },
+      {
+        color: "#fbc7d4",
+      },
+    ],
   },
   {
     name: "Petrol",
-    colors: ["#BBD2C5", "#536976"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#BBD2C5",
+      },
+      {
+        color: "#536976",
+      },
+    ],
   },
   {
     name: "Sky",
-    colors: ["#076585", "#fff"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#076585",
+      },
+      {
+        color: "#fff",
+      },
+    ],
   },
   {
     name: "Sel",
-    colors: ["#00467F", "#A5CC82"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00467F",
+      },
+      {
+        color: "#A5CC82",
+      },
+    ],
   },
   {
     name: "Afternoon",
-    colors: ["#000C40", "#607D8B"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#000C40",
+      },
+      {
+        color: "#607D8B",
+      },
+    ],
   },
   {
     name: "Skyline",
-    colors: ["#1488CC", "#2B32B2"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1488CC",
+      },
+      {
+        color: "#2B32B2",
+      },
+    ],
   },
   {
     name: "DIMIGO",
-    colors: ["#ec008c", "#fc6767"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ec008c",
+      },
+      {
+        color: "#fc6767",
+      },
+    ],
   },
   {
     name: "Purple Love",
-    colors: ["#cc2b5e", "#753a88"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#cc2b5e",
+      },
+      {
+        color: "#753a88",
+      },
+    ],
   },
   {
     name: "Sexy Blue",
-    colors: ["#2193b0", "#6dd5ed"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2193b0",
+      },
+      {
+        color: "#6dd5ed",
+      },
+    ],
   },
   {
     name: "Blooker20",
-    colors: ["#e65c00", "#F9D423"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#e65c00",
+      },
+      {
+        color: "#F9D423",
+      },
+    ],
   },
   {
     name: "Sea Blue",
-    colors: ["#2b5876", "#4e4376"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2b5876",
+      },
+      {
+        color: "#4e4376",
+      },
+    ],
   },
   {
     name: "Nimvelo",
-    colors: ["#314755", "#26a0da"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#314755",
+      },
+      {
+        color: "#26a0da",
+      },
+    ],
   },
   {
     name: "Hazel",
-    colors: ["#77A1D3", "#79CBCA", "#E684AE"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#77A1D3",
+      },
+      {
+        color: "#79CBCA",
+      },
+      {
+        color: "#E684AE",
+      },
+    ],
   },
   {
     name: "Noon to Dusk",
-    colors: ["#ff6e7f", "#bfe9ff"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff6e7f",
+      },
+      {
+        color: "#bfe9ff",
+      },
+    ],
   },
   {
     name: "YouTube",
-    colors: ["#e52d27", "#b31217"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#e52d27",
+      },
+      {
+        color: "#b31217",
+      },
+    ],
   },
   {
     name: "Cool Brown",
-    colors: ["#603813", "#b29f94"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#603813",
+      },
+      {
+        color: "#b29f94",
+      },
+    ],
   },
   {
     name: "Harmonic Energy",
-    colors: ["#16A085", "#F4D03F"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#16A085",
+      },
+      {
+        color: "#F4D03F",
+      },
+    ],
   },
   {
     name: "Playing with Reds",
-    colors: ["#D31027", "#EA384D"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#D31027",
+      },
+      {
+        color: "#EA384D",
+      },
+    ],
   },
   {
     name: "Sunny Days",
-    colors: ["#EDE574", "#E1F5C4"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#EDE574",
+      },
+      {
+        color: "#E1F5C4",
+      },
+    ],
   },
   {
     name: "Green Beach",
-    colors: ["#02AAB0", "#00CDAC"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#02AAB0",
+      },
+      {
+        color: "#00CDAC",
+      },
+    ],
   },
   {
     name: "Intuitive Purple",
-    colors: ["#DA22FF", "#9733EE"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#DA22FF",
+      },
+      {
+        color: "#9733EE",
+      },
+    ],
   },
   {
     name: "Emerald Water",
-    colors: ["#348F50", "#56B4D3"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#348F50",
+      },
+      {
+        color: "#56B4D3",
+      },
+    ],
   },
   {
     name: "Lemon Twist",
-    colors: ["#3CA55C", "#B5AC49"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#3CA55C",
+      },
+      {
+        color: "#B5AC49",
+      },
+    ],
   },
   {
     name: "Monte Carlo",
-    colors: ["#CC95C0", "#DBD4B4", "#7AA1D2"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#CC95C0",
+      },
+      {
+        color: "#DBD4B4",
+      },
+      {
+        color: "#7AA1D2",
+      },
+    ],
   },
   {
     name: "Horizon",
-    colors: ["#003973", "#E5E5BE"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#003973",
+      },
+      {
+        color: "#E5E5BE",
+      },
+    ],
   },
   {
     name: "Rose Water",
-    colors: ["#E55D87", "#5FC3E4"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#E55D87",
+      },
+      {
+        color: "#5FC3E4",
+      },
+    ],
   },
   {
     name: "Frozen",
-    colors: ["#403B4A", "#E7E9BB"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#403B4A",
+      },
+      {
+        color: "#E7E9BB",
+      },
+    ],
   },
   {
     name: "Mango Pulp",
-    colors: ["#F09819", "#EDDE5D"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F09819",
+      },
+      {
+        color: "#EDDE5D",
+      },
+    ],
   },
   {
     name: "Bloody Mary",
-    colors: ["#FF512F", "#DD2476"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FF512F",
+      },
+      {
+        color: "#DD2476",
+      },
+    ],
   },
   {
     name: "Aubergine",
-    colors: ["#AA076B", "#61045F"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#AA076B",
+      },
+      {
+        color: "#61045F",
+      },
+    ],
   },
   {
     name: "Aqua Marine",
-    colors: ["#1A2980", "#26D0CE"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1A2980",
+      },
+      {
+        color: "#26D0CE",
+      },
+    ],
   },
   {
     name: "Sunrise",
-    colors: ["#FF512F", "#F09819"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#FF512F",
+      },
+      {
+        color: "#F09819",
+      },
+    ],
   },
   {
     name: "Purple Paradise",
-    colors: ["#1D2B64", "#F8CDDA"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#1D2B64",
+      },
+      {
+        color: "#F8CDDA",
+      },
+    ],
   },
   {
     name: "Stripe",
-    colors: ["#1FA2FF", "#12D8FA", "#A6FFCB"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1FA2FF",
+      },
+      {
+        color: "#12D8FA",
+      },
+      {
+        color: "#A6FFCB",
+      },
+    ],
   },
   {
     name: "Sea Weed",
-    colors: ["#4CB8C4", "#3CD3AD"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4CB8C4",
+      },
+      {
+        color: "#3CD3AD",
+      },
+    ],
   },
   {
     name: "Pinky",
-    colors: ["#DD5E89", "#F7BB97"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#DD5E89",
+      },
+      {
+        color: "#F7BB97",
+      },
+    ],
   },
   {
     name: "Cherry",
-    colors: ["#EB3349", "#F45C43"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#EB3349",
+      },
+      {
+        color: "#F45C43",
+      },
+    ],
   },
   {
     name: "Mojito",
-    colors: ["#1D976C", "#93F9B9"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#1D976C",
+      },
+      {
+        color: "#93F9B9",
+      },
+    ],
   },
   {
     name: "Juicy Orange",
-    colors: ["#FF8008", "#FFC837"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#FF8008",
+      },
+      {
+        color: "#FFC837",
+      },
+    ],
   },
   {
     name: "Mirage",
-    colors: ["#16222A", "#3A6073"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#16222A",
+      },
+      {
+        color: "#3A6073",
+      },
+    ],
   },
   {
     name: "Steel Gray",
-    colors: ["#1F1C2C", "#928DAB"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#1F1C2C",
+      },
+      {
+        color: "#928DAB",
+      },
+    ],
   },
   {
     name: "Kashmir",
-    colors: ["#614385", "#516395"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#614385",
+      },
+      {
+        color: "#516395",
+      },
+    ],
   },
   {
     name: "Electric Violet",
-    colors: ["#4776E6", "#8E54E9"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#4776E6",
+      },
+      {
+        color: "#8E54E9",
+      },
+    ],
   },
   {
     name: "Venice Blue",
-    colors: ["#085078", "#85D8CE"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#085078",
+      },
+      {
+        color: "#85D8CE",
+      },
+    ],
   },
   {
     name: "Bora Bora",
-    colors: ["#2BC0E4", "#EAECC6"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2BC0E4",
+      },
+      {
+        color: "#EAECC6",
+      },
+    ],
   },
   {
     name: "Moss",
-    colors: ["#134E5E", "#71B280"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#134E5E",
+      },
+      {
+        color: "#71B280",
+      },
+    ],
   },
   {
     name: "Shroom Haze",
-    colors: ["#5C258D", "#4389A2"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#5C258D",
+      },
+      {
+        color: "#4389A2",
+      },
+    ],
   },
   {
     name: "Mystic",
-    colors: ["#757F9A", "#D7DDE8"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#757F9A",
+      },
+      {
+        color: "#D7DDE8",
+      },
+    ],
   },
   {
     name: "Midnight City",
-    colors: ["#232526", "#414345"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#232526",
+      },
+      {
+        color: "#414345",
+      },
+    ],
   },
   {
     name: "Sea Blizz",
-    colors: ["#1CD8D2", "#93EDC7"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1CD8D2",
+      },
+      {
+        color: "#93EDC7",
+      },
+    ],
   },
   {
     name: "Opa",
-    colors: ["#3D7EAA", "#FFE47A"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#3D7EAA",
+      },
+      {
+        color: "#FFE47A",
+      },
+    ],
   },
   {
     name: "Titanium",
-    colors: ["#283048", "#859398"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#283048",
+      },
+      {
+        color: "#859398",
+      },
+    ],
   },
   {
     name: "Mantle",
-    colors: ["#24C6DC", "#514A9D"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#24C6DC",
+      },
+      {
+        color: "#514A9D",
+      },
+    ],
   },
   {
     name: "Dracula",
-    colors: ["#DC2424", "#4A569D"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#DC2424",
+      },
+      {
+        color: "#4A569D",
+      },
+    ],
   },
   {
     name: "Peach",
-    colors: ["#ED4264", "#FFEDBC"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ED4264",
+      },
+      {
+        color: "#FFEDBC",
+      },
+    ],
   },
   {
     name: "Moonrise",
-    colors: ["#DAE2F8", "#D6A4A4"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#DAE2F8",
+      },
+      {
+        color: "#D6A4A4",
+      },
+    ],
   },
   {
     name: "Clouds",
-    colors: ["#ECE9E6", "#FFFFFF"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#ECE9E6",
+      },
+      {
+        color: "#FFFFFF",
+      },
+    ],
   },
   {
     name: "Stellar",
-    colors: ["#7474BF", "#348AC7"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#7474BF",
+      },
+      {
+        color: "#348AC7",
+      },
+    ],
   },
   {
     name: "Bourbon",
-    colors: ["#EC6F66", "#F3A183"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#EC6F66",
+      },
+      {
+        color: "#F3A183",
+      },
+    ],
   },
   {
     name: "Calm Darya",
-    colors: ["#5f2c82", "#49a09d"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#5f2c82",
+      },
+      {
+        color: "#49a09d",
+      },
+    ],
   },
   {
     name: "Influenza",
-    colors: ["#C04848", "#480048"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#C04848",
+      },
+      {
+        color: "#480048",
+      },
+    ],
   },
   {
     name: "Shrimpy",
-    colors: ["#e43a15", "#e65245"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#e43a15",
+      },
+      {
+        color: "#e65245",
+      },
+    ],
   },
   {
     name: "Army",
-    colors: ["#414d0b", "#727a17"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#414d0b",
+      },
+      {
+        color: "#727a17",
+      },
+    ],
   },
   {
     name: "Miaka",
-    colors: ["#FC354C", "#0ABFBC"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FC354C",
+      },
+      {
+        color: "#0ABFBC",
+      },
+    ],
   },
   {
     name: "Pinot Noir",
-    colors: ["#4b6cb7", "#182848"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4b6cb7",
+      },
+      {
+        color: "#182848",
+      },
+    ],
   },
   {
     name: "Day Tripper",
-    colors: ["#f857a6", "#ff5858"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#f857a6",
+      },
+      {
+        color: "#ff5858",
+      },
+    ],
   },
   {
     name: "Namn",
-    colors: ["#a73737", "#7a2828"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#a73737",
+      },
+      {
+        color: "#7a2828",
+      },
+    ],
   },
   {
     name: "Blurry Beach",
-    colors: ["#d53369", "#cbad6d"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#d53369",
+      },
+      {
+        color: "#cbad6d",
+      },
+    ],
   },
   {
     name: "Vasily",
-    colors: ["#e9d362", "#333333"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#e9d362",
+      },
+      {
+        color: "#333333",
+      },
+    ],
   },
   {
     name: "A Lost Memory",
-    colors: ["#DE6262", "#FFB88C"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#DE6262",
+      },
+      {
+        color: "#FFB88C",
+      },
+    ],
   },
   {
     name: "Petrichor",
-    colors: ["#666600", "#999966"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#666600",
+      },
+      {
+        color: "#999966",
+      },
+    ],
   },
   {
     name: "Jonquil",
-    colors: ["#FFEEEE", "#DDEFBB"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#FFEEEE",
+      },
+      {
+        color: "#DDEFBB",
+      },
+    ],
   },
   {
     name: "Sirius Tamed",
-    colors: ["#EFEFBB", "#D4D3DD"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#EFEFBB",
+      },
+      {
+        color: "#D4D3DD",
+      },
+    ],
   },
   {
     name: "Kyoto",
-    colors: ["#c21500", "#ffc500"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#c21500",
+      },
+      {
+        color: "#ffc500",
+      },
+    ],
   },
   {
     name: "Misty Meadow",
-    colors: ["#215f00", "#e4e4d9"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#215f00",
+      },
+      {
+        color: "#e4e4d9",
+      },
+    ],
   },
   {
     name: "Aqualicious",
-    colors: ["#50C9C3", "#96DEDA"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#50C9C3",
+      },
+      {
+        color: "#96DEDA",
+      },
+    ],
   },
   {
     name: "Moor",
-    colors: ["#616161", "#9bc5c3"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#616161",
+      },
+      {
+        color: "#9bc5c3",
+      },
+    ],
   },
   {
     name: "Almost",
-    colors: ["#ddd6f3", "#faaca8"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#ddd6f3",
+      },
+      {
+        color: "#faaca8",
+      },
+    ],
   },
   {
     name: "Forever Lost",
-    colors: ["#5D4157", "#A8CABA"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#5D4157",
+      },
+      {
+        color: "#A8CABA",
+      },
+    ],
   },
   {
     name: "Winter",
-    colors: ["#E6DADA", "#274046"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#E6DADA",
+      },
+      {
+        color: "#274046",
+      },
+    ],
   },
   {
     name: "Nelson",
-    colors: ["#f2709c", "#ff9472"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#f2709c",
+      },
+      {
+        color: "#ff9472",
+      },
+    ],
   },
   {
     name: "Autumn",
-    colors: ["#DAD299", "#B0DAB9"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#DAD299",
+      },
+      {
+        color: "#B0DAB9",
+      },
+    ],
   },
   {
     name: "Candy",
-    colors: ["#D3959B", "#BFE6BA"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#D3959B",
+      },
+      {
+        color: "#BFE6BA",
+      },
+    ],
   },
   {
     name: "Reef",
-    colors: ["#00d2ff", "#3a7bd5"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00d2ff",
+      },
+      {
+        color: "#3a7bd5",
+      },
+    ],
   },
   {
     name: "The Strain",
-    colors: ["#870000", "#190A05"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#870000",
+      },
+      {
+        color: "#190A05",
+      },
+    ],
   },
   {
     name: "Dirty Fog",
-    colors: ["#B993D6", "#8CA6DB"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#B993D6",
+      },
+      {
+        color: "#8CA6DB",
+      },
+    ],
   },
   {
     name: "Earthly",
-    colors: ["#649173", "#DBD5A4"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#649173",
+      },
+      {
+        color: "#DBD5A4",
+      },
+    ],
   },
   {
     name: "Virgin",
-    colors: ["#C9FFBF", "#FFAFBD"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#C9FFBF",
+      },
+      {
+        color: "#FFAFBD",
+      },
+    ],
   },
   {
     name: "Ash",
-    colors: ["#606c88", "#3f4c6b"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#606c88",
+      },
+      {
+        color: "#3f4c6b",
+      },
+    ],
   },
   {
     name: "Cherryblossoms",
-    colors: ["#FBD3E9", "#BB377D"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FBD3E9",
+      },
+      {
+        color: "#BB377D",
+      },
+    ],
   },
   {
     name: "Parklife",
-    colors: ["#ADD100", "#7B920A"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#ADD100",
+      },
+      {
+        color: "#7B920A",
+      },
+    ],
   },
   {
     name: "Dance To Forget",
-    colors: ["#FF4E50", "#F9D423"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FF4E50",
+      },
+      {
+        color: "#F9D423",
+      },
+    ],
   },
   {
     name: "Starfall",
-    colors: ["#F0C27B", "#4B1248"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#F0C27B",
+      },
+      {
+        color: "#4B1248",
+      },
+    ],
   },
   {
     name: "Red Mist",
-    colors: ["#000000", "#e74c3c"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#000000",
+      },
+      {
+        color: "#e74c3c",
+      },
+    ],
   },
   {
     name: "Teal Love",
-    colors: ["#AAFFA9", "#11FFBD"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#AAFFA9",
+      },
+      {
+        color: "#11FFBD",
+      },
+    ],
   },
   {
     name: "Neon Life",
-    colors: ["#B3FFAB", "#12FFF7"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#B3FFAB",
+      },
+      {
+        color: "#12FFF7",
+      },
+    ],
   },
   {
     name: "Man of Steel",
-    colors: ["#780206", "#061161"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#780206",
+      },
+      {
+        color: "#061161",
+      },
+    ],
   },
   {
     name: "Amethyst",
-    colors: ["#9D50BB", "#6E48AA"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#9D50BB",
+      },
+      {
+        color: "#6E48AA",
+      },
+    ],
   },
   {
     name: "Cheer Up Emo Kid",
-    colors: ["#556270", "#FF6B6B"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#556270",
+      },
+      {
+        color: "#FF6B6B",
+      },
+    ],
   },
   {
     name: "Shore",
-    colors: ["#70e1f5", "#ffd194"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#70e1f5",
+      },
+      {
+        color: "#ffd194",
+      },
+    ],
   },
   {
     name: "Facebook Messenger",
-    colors: ["#00c6ff", "#0072ff"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00c6ff",
+      },
+      {
+        color: "#0072ff",
+      },
+    ],
   },
   {
     name: "SoundCloud",
-    colors: ["#fe8c00", "#f83600"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#fe8c00",
+      },
+      {
+        color: "#f83600",
+      },
+    ],
   },
   {
     name: "Behongo",
-    colors: ["#52c234", "#061700"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#52c234",
+      },
+      {
+        color: "#061700",
+      },
+    ],
   },
   {
     name: "ServQuick",
-    colors: ["#485563", "#29323c"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#485563",
+      },
+      {
+        color: "#29323c",
+      },
+    ],
   },
   {
     name: "Friday",
-    colors: ["#83a4d4", "#b6fbff"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#83a4d4",
+      },
+      {
+        color: "#b6fbff",
+      },
+    ],
   },
   {
     name: "Martini",
-    colors: ["#FDFC47", "#24FE41"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#FDFC47",
+      },
+      {
+        color: "#24FE41",
+      },
+    ],
   },
   {
     name: "Metallic Toad",
-    colors: ["#abbaab", "#ffffff"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#abbaab",
+      },
+      {
+        color: "#ffffff",
+      },
+    ],
   },
   {
     name: "Between The Clouds",
-    colors: ["#73C8A9", "#373B44"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#73C8A9",
+      },
+      {
+        color: "#373B44",
+      },
+    ],
   },
   {
     name: "Crazy Orange I",
-    colors: ["#D38312", "#A83279"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#D38312",
+      },
+      {
+        color: "#A83279",
+      },
+    ],
   },
   {
     name: "Hersheys",
-    colors: ["#1e130c", "#9a8478"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#1e130c",
+      },
+      {
+        color: "#9a8478",
+      },
+    ],
   },
   {
     name: "Talking To Mice Elf",
-    colors: ["#948E99", "#2E1437"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#948E99",
+      },
+      {
+        color: "#2E1437",
+      },
+    ],
   },
   {
     name: "Purple Bliss",
-    colors: ["#360033", "#0b8793"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#360033",
+      },
+      {
+        color: "#0b8793",
+      },
+    ],
   },
   {
     name: "Predawn",
-    colors: ["#FFA17F", "#00223E"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#FFA17F",
+      },
+      {
+        color: "#00223E",
+      },
+    ],
   },
   {
     name: "Endless River",
-    colors: ["#43cea2", "#185a9d"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#43cea2",
+      },
+      {
+        color: "#185a9d",
+      },
+    ],
   },
   {
     name: "Pastel Orange at the Sun",
-    colors: ["#ffb347", "#ffcc33"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#ffb347",
+      },
+      {
+        color: "#ffcc33",
+      },
+    ],
   },
   {
     name: "Twitch",
-    colors: ["#6441A5", "#2a0845"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#6441A5",
+      },
+      {
+        color: "#2a0845",
+      },
+    ],
   },
   {
     name: "Atlas",
-    colors: ["#FEAC5E", "#C779D0", "#4BC0C8"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#FEAC5E",
+      },
+      {
+        color: "#C779D0",
+      },
+      {
+        color: "#4BC0C8",
+      },
+    ],
   },
   {
     name: "Instagram",
-    colors: ["#833ab4", "#fd1d1d", "#fcb045"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#833ab4",
+      },
+      {
+        color: "#fd1d1d",
+      },
+      {
+        color: "#fcb045",
+      },
+    ],
   },
   {
     name: "Flickr",
-    colors: ["#ff0084", "#33001b"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff0084",
+      },
+      {
+        color: "#33001b",
+      },
+    ],
   },
   {
     name: "Vine",
-    colors: ["#00bf8f", "#001510"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#00bf8f",
+      },
+      {
+        color: "#001510",
+      },
+    ],
   },
   {
     name: "Turquoise flow",
-    colors: ["#136a8a", "#267871"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#136a8a",
+      },
+      {
+        color: "#267871",
+      },
+    ],
   },
   {
     name: "Portrait",
-    colors: ["#8e9eab", "#eef2f3"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#8e9eab",
+      },
+      {
+        color: "#eef2f3",
+      },
+    ],
   },
   {
     name: "Virgin America",
-    colors: ["#7b4397", "#dc2430"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#7b4397",
+      },
+      {
+        color: "#dc2430",
+      },
+    ],
   },
   {
     name: "Koko Caramel",
-    colors: ["#D1913C", "#FFD194"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#D1913C",
+      },
+      {
+        color: "#FFD194",
+      },
+    ],
   },
   {
     name: "Fresh Turboscent",
-    colors: ["#F1F2B5", "#135058"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#F1F2B5",
+      },
+      {
+        color: "#135058",
+      },
+    ],
   },
   {
     name: "Green to dark",
-    colors: ["#6A9113", "#141517"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#6A9113",
+      },
+      {
+        color: "#141517",
+      },
+    ],
   },
   {
     name: "Ukraine",
-    colors: ["#004FF9", "#FFF94C"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#004FF9",
+      },
+      {
+        color: "#FFF94C",
+      },
+    ],
   },
   {
     name: "Curiosity blue",
-    colors: ["#525252", "#3d72b4"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#525252",
+      },
+      {
+        color: "#3d72b4",
+      },
+    ],
   },
   {
     name: "Dark Knight",
-    colors: ["#BA8B02", "#181818"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#BA8B02",
+      },
+      {
+        color: "#181818",
+      },
+    ],
   },
   {
     name: "Piglet",
-    colors: ["#ee9ca7", "#ffdde1"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ee9ca7",
+      },
+      {
+        color: "#ffdde1",
+      },
+    ],
   },
   {
     name: "Lizard",
-    colors: ["#304352", "#d7d2cc"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#304352",
+      },
+      {
+        color: "#d7d2cc",
+      },
+    ],
   },
   {
     name: "Sage Persuasion",
-    colors: ["#CCCCB2", "#757519"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#CCCCB2",
+      },
+      {
+        color: "#757519",
+      },
+    ],
   },
   {
     name: "Between Night and Day",
-    colors: ["#2c3e50", "#3498db"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#2c3e50",
+      },
+      {
+        color: "#3498db",
+      },
+    ],
   },
   {
     name: "Timber",
-    colors: ["#fc00ff", "#00dbde"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#fc00ff",
+      },
+      {
+        color: "#00dbde",
+      },
+    ],
   },
   {
     name: "Passion",
-    colors: ["#e53935", "#e35d5b"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#e53935",
+      },
+      {
+        color: "#e35d5b",
+      },
+    ],
   },
   {
     name: "Clear Sky",
-    colors: ["#005C97", "#363795"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#005C97",
+      },
+      {
+        color: "#363795",
+      },
+    ],
   },
   {
     name: "Master Card",
-    colors: ["#f46b45", "#eea849"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#f46b45",
+      },
+      {
+        color: "#eea849",
+      },
+    ],
   },
   {
     name: "Back To Earth",
-    colors: ["#00C9FF", "#92FE9D"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00C9FF",
+      },
+      {
+        color: "#92FE9D",
+      },
+    ],
   },
   {
     name: "Deep Purple",
-    colors: ["#673AB7", "#512DA8"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#673AB7",
+      },
+      {
+        color: "#512DA8",
+      },
+    ],
   },
   {
     name: "Little Leaf",
-    colors: ["#76b852", "#8DC26F"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#76b852",
+      },
+      {
+        color: "#8DC26F",
+      },
+    ],
   },
   {
     name: "Netflix",
-    colors: ["#8E0E00", "#1F1C18"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#8E0E00",
+      },
+      {
+        color: "#1F1C18",
+      },
+    ],
   },
   {
     name: "Light Orange",
-    colors: ["#FFB75E", "#ED8F03"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#FFB75E",
+      },
+      {
+        color: "#ED8F03",
+      },
+    ],
   },
   {
     name: "Green and Blue",
-    colors: ["#c2e59c", "#64b3f4"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#c2e59c",
+      },
+      {
+        color: "#64b3f4",
+      },
+    ],
   },
   {
     name: "Poncho",
-    colors: ["#403A3E", "#BE5869"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#403A3E",
+      },
+      {
+        color: "#BE5869",
+      },
+    ],
   },
   {
     name: "Back to the Future",
-    colors: ["#C02425", "#F0CB35"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#C02425",
+      },
+      {
+        color: "#F0CB35",
+      },
+    ],
   },
   {
     name: "Blush",
-    colors: ["#B24592", "#F15F79"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#B24592",
+      },
+      {
+        color: "#F15F79",
+      },
+    ],
   },
   {
     name: "Inbox",
-    colors: ["#457fca", "#5691c8"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#457fca",
+      },
+      {
+        color: "#5691c8",
+      },
+    ],
   },
   {
     name: "Purplin",
-    colors: ["#6a3093", "#a044ff"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#6a3093",
+      },
+      {
+        color: "#a044ff",
+      },
+    ],
   },
   {
     name: "Pale Wood",
-    colors: ["#eacda3", "#d6ae7b"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#eacda3",
+      },
+      {
+        color: "#d6ae7b",
+      },
+    ],
   },
   {
     name: "Haikus",
-    colors: ["#fd746c", "#ff9068"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#fd746c",
+      },
+      {
+        color: "#ff9068",
+      },
+    ],
   },
   {
     name: "Pizelex",
-    colors: ["#114357", "#F29492"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#114357",
+      },
+      {
+        color: "#F29492",
+      },
+    ],
   },
   {
     name: "Joomla",
-    colors: ["#1e3c72", "#2a5298"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1e3c72",
+      },
+      {
+        color: "#2a5298",
+      },
+    ],
   },
   {
     name: "Christmas",
-    colors: ["#2F7336", "#AA3A38"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#2F7336",
+      },
+      {
+        color: "#AA3A38",
+      },
+    ],
   },
   {
     name: "Minnesota Vikings",
-    colors: ["#5614B0", "#DBD65C"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#5614B0",
+      },
+      {
+        color: "#DBD65C",
+      },
+    ],
   },
   {
     name: "Miami Dolphins",
-    colors: ["#4DA0B0", "#D39D38"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4DA0B0",
+      },
+      {
+        color: "#D39D38",
+      },
+    ],
   },
   {
     name: "Forest",
-    colors: ["#5A3F37", "#2C7744"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#5A3F37",
+      },
+      {
+        color: "#2C7744",
+      },
+    ],
   },
   {
     name: "Nighthawk",
-    colors: ["#2980b9", "#2c3e50"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2980b9",
+      },
+      {
+        color: "#2c3e50",
+      },
+    ],
   },
   {
     name: "Superman",
-    colors: ["#0099F7", "#F11712"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0099F7",
+      },
+      {
+        color: "#F11712",
+      },
+    ],
   },
   {
     name: "Suzy",
-    colors: ["#834d9b", "#d04ed6"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#834d9b",
+      },
+      {
+        color: "#d04ed6",
+      },
+    ],
   },
   {
     name: "Dark Skies",
-    colors: ["#4B79A1", "#283E51"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4B79A1",
+      },
+      {
+        color: "#283E51",
+      },
+    ],
   },
   {
     name: "Deep Space",
-    colors: ["#000000", "#434343"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#000000",
+      },
+      {
+        color: "#434343",
+      },
+    ],
   },
   {
     name: "Decent",
-    colors: ["#4CA1AF", "#C4E0E5"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4CA1AF",
+      },
+      {
+        color: "#C4E0E5",
+      },
+    ],
   },
   {
     name: "Colors Of Sky",
-    colors: ["#E0EAFC", "#CFDEF3"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#E0EAFC",
+      },
+      {
+        color: "#CFDEF3",
+      },
+    ],
   },
   {
     name: "Purple White",
-    colors: ["#BA5370", "#F4E2D8"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#BA5370",
+      },
+      {
+        color: "#F4E2D8",
+      },
+    ],
   },
   {
     name: "Ali",
-    colors: ["#ff4b1f", "#1fddff"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff4b1f",
+      },
+      {
+        color: "#1fddff",
+      },
+    ],
   },
   {
     name: "Alihossein",
-    colors: ["#f7ff00", "#db36a4"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#f7ff00",
+      },
+      {
+        color: "#db36a4",
+      },
+    ],
   },
   {
     name: "Shahabi",
-    colors: ["#a80077", "#66ff00"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#a80077",
+      },
+      {
+        color: "#66ff00",
+      },
+    ],
   },
   {
     name: "Red Ocean",
-    colors: ["#1D4350", "#A43931"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1D4350",
+      },
+      {
+        color: "#A43931",
+      },
+    ],
   },
   {
     name: "Tranquil",
-    colors: ["#EECDA3", "#EF629F"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#EECDA3",
+      },
+      {
+        color: "#EF629F",
+      },
+    ],
   },
   {
     name: "Transfile",
-    colors: ["#16BFFD", "#CB3066"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#16BFFD",
+      },
+      {
+        color: "#CB3066",
+      },
+    ],
   },
-
   {
     name: "Sylvia",
-    colors: ["#ff4b1f", "#ff9068"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff4b1f",
+      },
+      {
+        color: "#ff9068",
+      },
+    ],
   },
   {
     name: "Sweet Morning",
-    colors: ["#FF5F6D", "#FFC371"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FF5F6D",
+      },
+      {
+        color: "#FFC371",
+      },
+    ],
   },
   {
     name: "Politics",
-    colors: ["#2196f3", "#f44336"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2196f3",
+      },
+      {
+        color: "#f44336",
+      },
+    ],
   },
   {
     name: "Bright Vault",
-    colors: ["#00d2ff", "#928DAB"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00d2ff",
+      },
+      {
+        color: "#928DAB",
+      },
+    ],
   },
   {
     name: "Solid Vault",
-    colors: ["#3a7bd5", "#3a6073"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#3a7bd5",
+      },
+      {
+        color: "#3a6073",
+      },
+    ],
   },
   {
     name: "Sunset",
-    colors: ["#0B486B", "#F56217"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0B486B",
+      },
+      {
+        color: "#F56217",
+      },
+    ],
   },
   {
     name: "Grapefruit Sunset",
-    colors: ["#e96443", "#904e95"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#e96443",
+      },
+      {
+        color: "#904e95",
+      },
+    ],
   },
   {
     name: "Deep Sea Space",
-    colors: ["#2C3E50", "#4CA1AF"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#2C3E50",
+      },
+      {
+        color: "#4CA1AF",
+      },
+    ],
   },
   {
     name: "Dusk",
-    colors: ["#2C3E50", "#FD746C"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#2C3E50",
+      },
+      {
+        color: "#FD746C",
+      },
+    ],
   },
   {
     name: "Minimal Red",
-    colors: ["#F00000", "#DC281E"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#F00000",
+      },
+      {
+        color: "#DC281E",
+      },
+    ],
   },
   {
     name: "Royal",
-    colors: ["#141E30", "#243B55"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#141E30",
+      },
+      {
+        color: "#243B55",
+      },
+    ],
   },
   {
     name: "Mauve",
-    colors: ["#42275a", "#734b6d"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#42275a",
+      },
+      {
+        color: "#734b6d",
+      },
+    ],
   },
   {
     name: "Frost",
-    colors: ["#000428", "#004e92"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#000428",
+      },
+      {
+        color: "#004e92",
+      },
+    ],
   },
   {
     name: "Lush",
-    colors: ["#56ab2f", "#a8e063"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#56ab2f",
+      },
+      {
+        color: "#a8e063",
+      },
+    ],
   },
   {
     name: "Firewatch",
-    colors: ["#cb2d3e", "#ef473a"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#cb2d3e",
+      },
+      {
+        color: "#ef473a",
+      },
+    ],
   },
   {
     name: "Sherbert",
-    colors: ["#f79d00", "#64f38c"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#f79d00",
+      },
+      {
+        color: "#64f38c",
+      },
+    ],
   },
   {
     name: "Blood Red",
-    colors: ["#f85032", "#e73827"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#f85032",
+      },
+      {
+        color: "#e73827",
+      },
+    ],
   },
   {
     name: "Sun on the Horizon",
-    colors: ["#fceabb", "#f8b500"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#fceabb",
+      },
+      {
+        color: "#f8b500",
+      },
+    ],
   },
   {
     name: "IIIT Delhi",
-    colors: ["#808080", "#3fada8"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#808080",
+      },
+      {
+        color: "#3fada8",
+      },
+    ],
   },
   {
     name: "Jupiter",
-    colors: ["#ffd89b", "#19547b"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#ffd89b",
+      },
+      {
+        color: "#19547b",
+      },
+    ],
   },
   {
     name: "50 Shades of Grey",
-    colors: ["#bdc3c7", "#2c3e50"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#bdc3c7",
+      },
+      {
+        color: "#2c3e50",
+      },
+    ],
   },
   {
     name: "Dania",
-    colors: ["#BE93C5", "#7BC6CC"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#BE93C5",
+      },
+      {
+        color: "#7BC6CC",
+      },
+    ],
   },
   {
     name: "Limeade",
-    colors: ["#A1FFCE", "#FAFFD1"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#A1FFCE",
+      },
+      {
+        color: "#FAFFD1",
+      },
+    ],
   },
   {
     name: "Disco",
-    colors: ["#4ECDC4", "#556270"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4ECDC4",
+      },
+      {
+        color: "#556270",
+      },
+    ],
   },
   {
     name: "Love Couple",
-    colors: ["#3a6186", "#89253e"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#3a6186",
+      },
+      {
+        color: "#89253e",
+      },
+    ],
   },
   {
     name: "Azure Pop",
-    colors: ["#ef32d9", "#89fffd"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#ef32d9",
+      },
+      {
+        color: "#89fffd",
+      },
+    ],
   },
   {
     name: "Nepal",
-    colors: ["#de6161", "#2657eb"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#de6161",
+      },
+      {
+        color: "#2657eb",
+      },
+    ],
   },
   {
     name: "Cosmic Fusion",
-    colors: ["#ff00cc", "#333399"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff00cc",
+      },
+      {
+        color: "#333399",
+      },
+    ],
   },
   {
     name: "Snapchat",
-    colors: ["#fffc00", "#ffffff"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#fffc00",
+      },
+      {
+        color: "#ffffff",
+      },
+    ],
   },
   {
     name: "Ed's Sunset Gradient",
-    colors: ["#ff7e5f", "#feb47b"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff7e5f",
+      },
+      {
+        color: "#feb47b",
+      },
+    ],
   },
   {
     name: "Brady Brady Fun Fun",
-    colors: ["#00c3ff", "#ffff1c"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00c3ff",
+      },
+      {
+        color: "#ffff1c",
+      },
+    ],
   },
   {
     name: "Black Rosé",
-    colors: ["#f4c4f3", "#fc67fa"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#f4c4f3",
+      },
+      {
+        color: "#fc67fa",
+      },
+    ],
   },
   {
     name: "80's Purple",
-    colors: ["#41295a", "#2F0743"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#41295a",
+      },
+      {
+        color: "#2F0743",
+      },
+    ],
   },
   {
     name: "Radar",
-    colors: ["#A770EF", "#CF8BF3", "#FDB99B"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#A770EF",
+      },
+      {
+        color: "#CF8BF3",
+      },
+      {
+        color: "#FDB99B",
+      },
+    ],
   },
   {
     name: "Ibiza Sunset",
-    colors: ["#ee0979", "#ff6a00"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ee0979",
+      },
+      {
+        color: "#ff6a00",
+      },
+    ],
   },
   {
     name: "Dawn",
-    colors: ["#F3904F", "#3B4371"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F3904F",
+      },
+      {
+        color: "#3B4371",
+      },
+    ],
   },
   {
     name: "Mild",
-    colors: ["#67B26F", "#4ca2cd"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#67B26F",
+      },
+      {
+        color: "#4ca2cd",
+      },
+    ],
   },
   {
     name: "Vice City",
-    colors: ["#3494E6", "#EC6EAD"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#3494E6",
+      },
+      {
+        color: "#EC6EAD",
+      },
+    ],
   },
   {
     name: "Jaipur",
-    colors: ["#DBE6F6", "#C5796D"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#DBE6F6",
+      },
+      {
+        color: "#C5796D",
+      },
+    ],
   },
   {
     name: "Jodhpur",
-    colors: ["#9CECFB", "#65C7F7", "#0052D4"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#9CECFB",
+      },
+      {
+        color: "#65C7F7",
+      },
+      {
+        color: "#0052D4",
+      },
+    ],
   },
   {
     name: "Cocoaa Ice",
-    colors: ["#c0c0aa", "#1cefff"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#c0c0aa",
+      },
+      {
+        color: "#1cefff",
+      },
+    ],
   },
   {
     name: "EasyMed",
-    colors: ["#DCE35B", "#45B649"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#DCE35B",
+      },
+      {
+        color: "#45B649",
+      },
+    ],
   },
   {
     name: "Rose Colored Lenses",
-    colors: ["#E8CBC0", "#636FA4"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#E8CBC0",
+      },
+      {
+        color: "#636FA4",
+      },
+    ],
   },
   {
     name: "What lies Beyond",
-    colors: ["#F0F2F0", "#000C40"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#F0F2F0",
+      },
+      {
+        color: "#000C40",
+      },
+    ],
   },
   {
     name: "Roseanna",
-    colors: ["#FFAFBD", "#ffc3a0"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FFAFBD",
+      },
+      {
+        color: "#ffc3a0",
+      },
+    ],
   },
   {
     name: "Honey Dew",
-    colors: ["#43C6AC", "#F8FFAE"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#43C6AC",
+      },
+      {
+        color: "#F8FFAE",
+      },
+    ],
   },
   {
     name: "Under the Lake",
-    colors: ["#093028", "#237A57"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#093028",
+      },
+      {
+        color: "#237A57",
+      },
+    ],
   },
   {
     name: "The Blue Lagoon",
-    colors: ["#43C6AC", "#191654"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#43C6AC",
+      },
+      {
+        color: "#191654",
+      },
+    ],
   },
   {
     name: "Can You Feel The Love Tonight",
-    colors: ["#4568DC", "#B06AB3"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4568DC",
+      },
+      {
+        color: "#B06AB3",
+      },
+    ],
   },
   {
     name: "Very Blue",
-    colors: ["#0575E6", "#021B79"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0575E6",
+      },
+      {
+        color: "#021B79",
+      },
+    ],
   },
   {
     name: "Love and Liberty",
-    colors: ["#200122", "#6f0000"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#200122",
+      },
+      {
+        color: "#6f0000",
+      },
+    ],
   },
   {
     name: "Orca",
-    colors: ["#44A08D", "#093637"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#44A08D",
+      },
+      {
+        color: "#093637",
+      },
+    ],
   },
   {
     name: "Venice",
-    colors: ["#6190E8", "#A7BFE8"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#6190E8",
+      },
+      {
+        color: "#A7BFE8",
+      },
+    ],
   },
   {
     name: "Pacific Dream",
-    colors: ["#34e89e", "#0f3443"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#34e89e",
+      },
+      {
+        color: "#0f3443",
+      },
+    ],
   },
   {
     name: "Learning and Leading",
-    colors: ["#F7971E", "#FFD200"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F7971E",
+      },
+      {
+        color: "#FFD200",
+      },
+    ],
   },
   {
     name: "Celestial",
-    colors: ["#C33764", "#1D2671"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#C33764",
+      },
+      {
+        color: "#1D2671",
+      },
+    ],
   },
   {
     name: "Purplepine",
-    colors: ["#20002c", "#cbb4d4"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#20002c",
+      },
+      {
+        color: "#cbb4d4",
+      },
+    ],
   },
   {
     name: "Sha la la",
-    colors: ["#D66D75", "#E29587"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#D66D75",
+      },
+      {
+        color: "#E29587",
+      },
+    ],
   },
   {
     name: "Mini",
-    colors: ["#30E8BF", "#FF8235"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#30E8BF",
+      },
+      {
+        color: "#FF8235",
+      },
+    ],
   },
   {
     name: "Maldives",
-    colors: ["#B2FEFA", "#0ED2F7"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#B2FEFA",
+      },
+      {
+        color: "#0ED2F7",
+      },
+    ],
   },
   {
     name: "Cinnamint",
-    colors: ["#4AC29A", "#BDFFF3"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#4AC29A",
+      },
+      {
+        color: "#BDFFF3",
+      },
+    ],
   },
   {
     name: "Html",
-    colors: ["#E44D26", "#F16529"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#E44D26",
+      },
+      {
+        color: "#F16529",
+      },
+    ],
   },
   {
     name: "Coal",
-    colors: ["#EB5757", "#000000"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#EB5757",
+      },
+      {
+        color: "#000000",
+      },
+    ],
   },
   {
     name: "Sunkist",
-    colors: ["#F2994A", "#F2C94C"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F2994A",
+      },
+      {
+        color: "#F2C94C",
+      },
+    ],
   },
   {
     name: "Blue Skies",
-    colors: ["#56CCF2", "#2F80ED"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#56CCF2",
+      },
+      {
+        color: "#2F80ED",
+      },
+    ],
   },
   {
     name: "Chitty Chitty Bang Bang",
-    colors: ["#007991", "#78ffd6"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#007991",
+      },
+      {
+        color: "#78ffd6",
+      },
+    ],
   },
   {
     name: "Visions of Grandeur",
-    colors: ["#000046", "#1CB5E0"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#000046",
+      },
+      {
+        color: "#1CB5E0",
+      },
+    ],
   },
   {
     name: "Crystal Clear",
-    colors: ["#159957", "#155799"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#159957",
+      },
+      {
+        color: "#155799",
+      },
+    ],
   },
   {
     name: "Mello",
-    colors: ["#c0392b", "#8e44ad"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#c0392b",
+      },
+      {
+        color: "#8e44ad",
+      },
+    ],
   },
   {
     name: "Compare Now",
-    colors: ["#EF3B36", "#FFFFFF"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#EF3B36",
+      },
+      {
+        color: "#FFFFFF",
+      },
+    ],
   },
   {
     name: "Meridian",
-    colors: ["#283c86", "#45a247"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#283c86",
+      },
+      {
+        color: "#45a247",
+      },
+    ],
   },
   {
     name: "Relay",
-    colors: ["#3A1C71", "#D76D77", "#FFAF7B"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#3A1C71",
+      },
+      {
+        color: "#D76D77",
+      },
+      {
+        color: "#FFAF7B",
+      },
+    ],
   },
   {
     name: "Alive",
-    colors: ["#CB356B", "#BD3F32"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#CB356B",
+      },
+      {
+        color: "#BD3F32",
+      },
+    ],
   },
   {
     name: "Scooter",
-    colors: ["#36D1DC", "#5B86E5"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#36D1DC",
+      },
+      {
+        color: "#5B86E5",
+      },
+    ],
   },
   {
     name: "Terminal",
-    colors: ["#000000", "#0f9b0f"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#000000",
+      },
+      {
+        color: "#0f9b0f",
+      },
+    ],
   },
   {
     name: "Telegram",
-    colors: ["#1c92d2", "#f2fcfe"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1c92d2",
+      },
+      {
+        color: "#f2fcfe",
+      },
+    ],
   },
   {
     name: "Crimson Tide",
-    colors: ["#642B73", "#C6426E"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#642B73",
+      },
+      {
+        color: "#C6426E",
+      },
+    ],
   },
   {
     name: "Socialive",
-    colors: ["#06beb6", "#48b1bf"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#06beb6",
+      },
+      {
+        color: "#48b1bf",
+      },
+    ],
   },
   {
     name: "Subu",
-    colors: ["#0cebeb", "#20e3b2", "#29ffc6"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0cebeb",
+      },
+      {
+        color: "#20e3b2",
+      },
+      {
+        color: "#29ffc6",
+      },
+    ],
   },
   {
     name: "Broken Hearts",
-    colors: ["#d9a7c7", "#fffcdc"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#d9a7c7",
+      },
+      {
+        color: "#fffcdc",
+      },
+    ],
   },
   {
     name: "Kimoby Is The New Blue",
-    colors: ["#396afc", "#2948ff"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#396afc",
+      },
+      {
+        color: "#2948ff",
+      },
+    ],
   },
   {
     name: "Dull",
-    colors: ["#C9D6FF", "#E2E2E2"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#C9D6FF",
+      },
+      {
+        color: "#E2E2E2",
+      },
+    ],
   },
   {
     name: "Purpink",
-    colors: ["#7F00FF", "#E100FF"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#7F00FF",
+      },
+      {
+        color: "#E100FF",
+      },
+    ],
   },
   {
     name: "Orange Coral",
-    colors: ["#ff9966", "#ff5e62"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#ff9966",
+      },
+      {
+        color: "#ff5e62",
+      },
+    ],
   },
   {
     name: "Summer",
-    colors: ["#22c1c3", "#fdbb2d"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#22c1c3",
+      },
+      {
+        color: "#fdbb2d",
+      },
+    ],
   },
   {
     name: "King Yna",
-    colors: ["#1a2a6c", "#b21f1f", "#fdbb2d"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1a2a6c",
+      },
+      {
+        color: "#b21f1f",
+      },
+      {
+        color: "#fdbb2d",
+      },
+    ],
   },
   {
     name: "Velvet Sun",
-    colors: ["#e1eec3", "#f05053"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#e1eec3",
+      },
+      {
+        color: "#f05053",
+      },
+    ],
   },
   {
     name: "Zinc",
-    colors: ["#ADA996", "#F2F2F2", "#DBDBDB", "#EAEAEA"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#ADA996",
+      },
+      {
+        color: "#F2F2F2",
+      },
+      {
+        color: "#DBDBDB",
+      },
+      {
+        color: "#EAEAEA",
+      },
+    ],
   },
   {
     name: "Hydrogen",
-    colors: ["#667db6", "#0082c8", "#0082c8", "#667db6"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#667db6",
+      },
+      {
+        color: "#0082c8",
+      },
+      {
+        color: "#0082c8",
+      },
+      {
+        color: "#667db6",
+      },
+    ],
   },
   {
     name: "Argon",
-    colors: ["#03001e", "#7303c0", "#ec38bc", "#fdeff9"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#03001e",
+      },
+      {
+        color: "#7303c0",
+      },
+      {
+        color: "#ec38bc",
+      },
+      {
+        color: "#fdeff9",
+      },
+    ],
   },
   {
     name: "Lithium",
-    colors: ["#6D6027", "#D3CBB8"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#6D6027",
+      },
+      {
+        color: "#D3CBB8",
+      },
+    ],
   },
   {
     name: "Digital Water",
-    colors: ["#74ebd5", "#ACB6E5"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#74ebd5",
+      },
+      {
+        color: "#ACB6E5",
+      },
+    ],
   },
   {
     name: "Orange Fun",
-    colors: ["#fc4a1a", "#f7b733"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#fc4a1a",
+      },
+      {
+        color: "#f7b733",
+      },
+    ],
   },
   {
     name: "Rainbow Blue",
-    colors: ["#00F260", "#0575E6"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#00F260",
+      },
+      {
+        color: "#0575E6",
+      },
+    ],
   },
   {
     name: "Pink Flavour",
-    colors: ["#800080", "#ffc0cb"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#800080",
+      },
+      {
+        color: "#ffc0cb",
+      },
+    ],
   },
   {
     name: "Sulphur",
-    colors: ["#CAC531", "#F3F9A7"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#CAC531",
+      },
+      {
+        color: "#F3F9A7",
+      },
+    ],
   },
   {
     name: "Selenium",
-    colors: ["#3C3B3F", "#605C3C"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#3C3B3F",
+      },
+      {
+        color: "#605C3C",
+      },
+    ],
   },
   {
     name: "Delicate",
-    colors: ["#D3CCE3", "#E9E4F0"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#D3CCE3",
+      },
+      {
+        color: "#E9E4F0",
+      },
+    ],
   },
   {
     name: "Ohhappiness",
-    colors: ["#00b09b", "#96c93d"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#00b09b",
+      },
+      {
+        color: "#96c93d",
+      },
+    ],
   },
   {
     name: "Lawrencium",
-    colors: ["#0f0c29", "#302b63", "#24243e"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#0f0c29",
+      },
+      {
+        color: "#302b63",
+      },
+      {
+        color: "#24243e",
+      },
+    ],
   },
   {
     name: "Relaxing red",
-    colors: ["#fffbd5", "#b20a2c"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#fffbd5",
+      },
+      {
+        color: "#b20a2c",
+      },
+    ],
   },
   {
     name: "Taran Tado",
-    colors: ["#23074d", "#cc5333"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#23074d",
+      },
+      {
+        color: "#cc5333",
+      },
+    ],
   },
   {
     name: "Bighead",
-    colors: ["#c94b4b", "#4b134f"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#c94b4b",
+      },
+      {
+        color: "#4b134f",
+      },
+    ],
   },
   {
     name: "Sublime Vivid",
-    colors: ["#FC466B", "#3F5EFB"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FC466B",
+      },
+      {
+        color: "#3F5EFB",
+      },
+    ],
   },
   {
     name: "Sublime Light",
-    colors: ["#FC5C7D", "#6A82FB"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FC5C7D",
+      },
+      {
+        color: "#6A82FB",
+      },
+    ],
   },
   {
     name: "Pun Yeta",
-    colors: ["#108dc7", "#ef8e38"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#108dc7",
+      },
+      {
+        color: "#ef8e38",
+      },
+    ],
   },
   {
     name: "Quepal",
-    colors: ["#11998e", "#38ef7d"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#11998e",
+      },
+      {
+        color: "#38ef7d",
+      },
+    ],
   },
   {
     name: "Sand to Blue",
-    colors: ["#3E5151", "#DECBA4"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#3E5151",
+      },
+      {
+        color: "#DECBA4",
+      },
+    ],
   },
   {
     name: "Wedding Day Blues",
-    colors: ["#40E0D0", "#FF8C00", "#FF0080"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#40E0D0",
+      },
+      {
+        color: "#FF8C00",
+      },
+      {
+        color: "#FF0080",
+      },
+    ],
   },
   {
     name: "Shifter",
-    colors: ["#bc4e9c", "#f80759"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#bc4e9c",
+      },
+      {
+        color: "#f80759",
+      },
+    ],
   },
   {
     name: "Red Sunset",
-    colors: ["#355C7D", "#6C5B7B", "#C06C84"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#355C7D",
+      },
+      {
+        color: "#6C5B7B",
+      },
+      {
+        color: "#C06C84",
+      },
+    ],
   },
   {
     name: "Moon Purple",
-    colors: ["#4e54c8", "#8f94fb"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#4e54c8",
+      },
+      {
+        color: "#8f94fb",
+      },
+    ],
   },
   {
     name: "Pure Lust",
-    colors: ["#333333", "#dd1818"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#333333",
+      },
+      {
+        color: "#dd1818",
+      },
+    ],
   },
   {
     name: "Slight Ocean View",
-    colors: ["#a8c0ff", "#3f2b96"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#a8c0ff",
+      },
+      {
+        color: "#3f2b96",
+      },
+    ],
   },
   {
     name: "eXpresso",
-    colors: ["#ad5389", "#3c1053"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ad5389",
+      },
+      {
+        color: "#3c1053",
+      },
+    ],
   },
   {
     name: "Shifty",
-    colors: ["#636363", "#a2ab58"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#636363",
+      },
+      {
+        color: "#a2ab58",
+      },
+    ],
   },
   {
     name: "Vanusa",
-    colors: ["#DA4453", "#89216B"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#DA4453",
+      },
+      {
+        color: "#89216B",
+      },
+    ],
   },
   {
     name: "Evening Night",
-    colors: ["#005AA7", "#FFFDE4"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#005AA7",
+      },
+      {
+        color: "#FFFDE4",
+      },
+    ],
   },
   {
     name: "Magic",
-    colors: ["#59C173", "#a17fe0", "#5D26C1"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#59C173",
+      },
+      {
+        color: "#a17fe0",
+      },
+      {
+        color: "#5D26C1",
+      },
+    ],
   },
   {
     name: "Margo",
-    colors: ["#FFEFBA", "#FFFFFF"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#FFEFBA",
+      },
+      {
+        color: "#FFFFFF",
+      },
+    ],
   },
   {
     name: "Blue Raspberry",
-    colors: ["#00B4DB", "#0083B0"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00B4DB",
+      },
+      {
+        color: "#0083B0",
+      },
+    ],
   },
   {
     name: "Citrus Peel",
-    colors: ["#FDC830", "#F37335"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#FDC830",
+      },
+      {
+        color: "#F37335",
+      },
+    ],
   },
   {
     name: "Sin City Red",
-    colors: ["#ED213A", "#93291E"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ED213A",
+      },
+      {
+        color: "#93291E",
+      },
+    ],
   },
   {
     name: "Rastafari",
-    colors: ["#1E9600", "#FFF200", "#FF0000"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#1E9600",
+      },
+      {
+        color: "#FFF200",
+      },
+      {
+        color: "#FF0000",
+      },
+    ],
   },
   {
     name: "Summer Dog",
-    colors: ["#a8ff78", "#78ffd6"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#a8ff78",
+      },
+      {
+        color: "#78ffd6",
+      },
+    ],
   },
   {
     name: "Wiretap",
-    colors: ["#8A2387", "#E94057", "#F27121"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#8A2387",
+      },
+      {
+        color: "#E94057",
+      },
+      {
+        color: "#F27121",
+      },
+    ],
   },
   {
     name: "Burning Orange",
-    colors: ["#FF416C", "#FF4B2B"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FF416C",
+      },
+      {
+        color: "#FF4B2B",
+      },
+    ],
   },
   {
     name: "Ultra Voilet",
-    colors: ["#654ea3", "#eaafc8"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#654ea3",
+      },
+      {
+        color: "#eaafc8",
+      },
+    ],
   },
   {
     name: "By Design",
-    colors: ["#009FFF", "#ec2F4B"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#009FFF",
+      },
+      {
+        color: "#ec2F4B",
+      },
+    ],
   },
   {
     name: "Kyoo Tah",
-    colors: ["#544a7d", "#ffd452"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#544a7d",
+      },
+      {
+        color: "#ffd452",
+      },
+    ],
   },
   {
     name: "Kye Meh",
-    colors: ["#8360c3", "#2ebf91"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#8360c3",
+      },
+      {
+        color: "#2ebf91",
+      },
+    ],
   },
   {
     name: "Kyoo Pal",
-    colors: ["#dd3e54", "#6be585"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#dd3e54",
+      },
+      {
+        color: "#6be585",
+      },
+    ],
   },
   {
     name: "Metapolis",
-    colors: ["#659999", "#f4791f"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#659999",
+      },
+      {
+        color: "#f4791f",
+      },
+    ],
   },
   {
     name: "Flare",
-    colors: ["#f12711", "#f5af19"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#f12711",
+      },
+      {
+        color: "#f5af19",
+      },
+    ],
   },
   {
     name: "Witching Hour",
-    colors: ["#c31432", "#240b36"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#c31432",
+      },
+      {
+        color: "#240b36",
+      },
+    ],
   },
   {
     name: "Azur Lane",
-    colors: ["#7F7FD5", "#86A8E7", "#91EAE4"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#7F7FD5",
+      },
+      {
+        color: "#86A8E7",
+      },
+      {
+        color: "#91EAE4",
+      },
+    ],
   },
   {
     name: "Neuromancer",
-    colors: ["#f953c6", "#b91d73"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#f953c6",
+      },
+      {
+        color: "#b91d73",
+      },
+    ],
   },
   {
     name: "Harvey",
-    colors: ["#1f4037", "#99f2c8"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1f4037",
+      },
+      {
+        color: "#99f2c8",
+      },
+    ],
   },
   {
     name: "Amin",
-    colors: ["#8E2DE2", "#4A00E0"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#8E2DE2",
+      },
+      {
+        color: "#4A00E0",
+      },
+    ],
   },
   {
     name: "Memariani",
-    colors: ["#aa4b6b", "#6b6b83", "#3b8d99"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#aa4b6b",
+      },
+      {
+        color: "#6b6b83",
+      },
+      {
+        color: "#3b8d99",
+      },
+    ],
   },
   {
     name: "Yoda",
-    colors: ["#FF0099", "#493240"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#FF0099",
+      },
+      {
+        color: "#493240",
+      },
+    ],
   },
   {
     name: "Cool Sky",
-    colors: ["#2980B9", "#6DD5FA", "#FFFFFF"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2980B9",
+      },
+      {
+        color: "#6DD5FA",
+      },
+      {
+        color: "#FFFFFF",
+      },
+    ],
   },
   {
     name: "Dark Ocean",
-    colors: ["#373B44", "#4286f4"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#373B44",
+      },
+      {
+        color: "#4286f4",
+      },
+    ],
   },
   {
     name: "Evening Sunshine",
-    colors: ["#b92b27", "#1565C0"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#b92b27",
+      },
+      {
+        color: "#1565C0",
+      },
+    ],
   },
   {
     name: "JShine",
-    colors: ["#12c2e9", "#c471ed", "#f64f59"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#12c2e9",
+      },
+      {
+        color: "#c471ed",
+      },
+      {
+        color: "#f64f59",
+      },
+    ],
   },
   {
     name: "Moonlit Asteroid",
-    colors: ["#0F2027", "#203A43", "#2C5364"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0F2027",
+      },
+      {
+        color: "#203A43",
+      },
+      {
+        color: "#2C5364",
+      },
+    ],
   },
   {
     name: "MegaTron",
-    colors: ["#C6FFDD", "#FBD786", "#f7797d"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#C6FFDD",
+      },
+      {
+        color: "#FBD786",
+      },
+      {
+        color: "#f7797d",
+      },
+    ],
   },
   {
     name: "Cool Blues",
-    colors: ["#2193b0", "#6dd5ed"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2193b0",
+      },
+      {
+        color: "#6dd5ed",
+      },
+    ],
   },
   {
     name: "Piggy Pink",
-    colors: ["#ee9ca7", "#ffdde1"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ee9ca7",
+      },
+      {
+        color: "#ffdde1",
+      },
+    ],
   },
   {
     name: "Grade Grey",
-    colors: ["#bdc3c7", "#2c3e50"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#bdc3c7",
+      },
+      {
+        color: "#2c3e50",
+      },
+    ],
   },
   {
     name: "Telko",
-    colors: ["#F36222", "#5CB644", "#007FC3"]
+    colorCategory: "orange",
+    colors: [
+      {
+        color: "#F36222",
+      },
+      {
+        color: "#5CB644",
+      },
+      {
+        color: "#007FC3",
+      },
+    ],
   },
   {
     name: "Zenta",
-    colors: ["#2A2D3E", "#FECB6E"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#2A2D3E",
+      },
+      {
+        color: "#FECB6E",
+      },
+    ],
   },
   {
     name: "Electric Peacock",
-    colors: ["#8a2be2", "#0000cd", "#228b22", "#ccff00"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#8a2be2",
+      },
+      {
+        color: "#0000cd",
+      },
+      {
+        color: "#228b22",
+      },
+      {
+        color: "#ccff00",
+      },
+    ],
   },
   {
     name: "Under Blue Green",
-    colors: ["#051937", "#004d7a", "#008793", "#00bf72", "#a8eb12"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#051937",
+      },
+      {
+        color: "#004d7a",
+      },
+      {
+        color: "#008793",
+      },
+      {
+        color: "#00bf72",
+      },
+      {
+        color: "#a8eb12",
+      },
+    ],
   },
   {
     name: "Lensod",
-    colors: ["#6025F5", "#FF5555"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#6025F5",
+      },
+      {
+        color: "#FF5555",
+      },
+    ],
   },
   {
     name: "Newspaper",
-    colors: ["#8a2be2", "#ffa500", "#f8f8ff"]
+    colorCategory: "purple",
+    colors: [
+      {
+        color: "#8a2be2",
+      },
+      {
+        color: "#ffa500",
+      },
+      {
+        color: "#f8f8ff",
+      },
+    ],
   },
   {
     name: "Dark Blue Gradient",
-    colors: ["#2774ae", "#002E5D", "#002E5D"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#2774ae",
+      },
+      {
+        color: "#002E5D",
+      },
+      {
+        color: "#002E5D",
+      },
+    ],
   },
   {
     name: "Dark Blu Two",
-    colors: ["#004680", "#4484BA"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#004680",
+      },
+      {
+        color: "#4484BA",
+      },
+    ],
   },
   {
     name: "Lemon Lime",
-    colors: ["#7ec6bc", "#ebe717"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#7ec6bc",
+      },
+      {
+        color: "#ebe717",
+      },
+    ],
   },
   {
     name: "Beleko",
-    colors: ["#ff1e56", "#f9c942", "#1e90ff"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff1e56",
+      },
+      {
+        color: "#f9c942",
+      },
+      {
+        color: "#1e90ff",
+      },
+    ],
   },
   {
     name: "Mango Papaya",
-    colors: ["#de8a41", "#2ada53"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#de8a41",
+      },
+      {
+        color: "#2ada53",
+      },
+    ],
   },
   {
     name: "Unicorn Rainbow",
-    colors: ["#f7f0ac", "#acf7f0", "#f0acf7"]
+    colorCategory: "yellow",
+    colors: [
+      {
+        color: "#f7f0ac",
+      },
+      {
+        color: "#acf7f0",
+      },
+      {
+        color: "#f0acf7",
+      },
+    ],
   },
   {
     name: "Flame",
-    colors: ["#ff0000", "#fdcf58"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff0000",
+      },
+      {
+        color: "#fdcf58",
+      },
+    ],
   },
   {
     name: "Blue Red",
-    colors: ["#36B1C7", "#960B33"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#36B1C7",
+      },
+      {
+        color: "#960B33",
+      },
+    ],
   },
   {
     name: "Twitter",
-    colors: ["#1DA1F2", "#009ffc"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#1DA1F2",
+      },
+      {
+        color: "#009ffc",
+      },
+    ],
   },
   {
     name: "Blooze",
-    colors: ["#6da6be", "#4b859e", "#6da6be"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#6da6be",
+      },
+      {
+        color: "#4b859e",
+      },
+      {
+        color: "#6da6be",
+      },
+    ],
   },
   {
     name: "Blue Slate",
-    colors: ["#B5B9FF", "#2B2C49"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#B5B9FF",
+      },
+      {
+        color: "#2B2C49",
+      },
+    ],
   },
   {
     name: "Space Light Green",
-    colors: ["#9FA0A8", "#5C7852"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#9FA0A8",
+      },
+      {
+        color: "#5C7852",
+      },
+    ],
   },
   {
     name: "Flower",
-    colors: ["#DCFFBD", "#CC86D1"]
+    colorCategory: "grey",
+    colors: [
+      {
+        color: "#DCFFBD",
+      },
+      {
+        color: "#CC86D1",
+      },
+    ],
   },
   {
     name: "Elate The Euge",
-    colors: ["#8BDEDA", "43ADD0", "998EE0", "E17DC2", "EF9393"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#8BDEDA",
+      },
+      {
+        color: "43ADD0",
+      },
+      {
+        color: "998EE0",
+      },
+      {
+        color: "E17DC2",
+      },
+      {
+        color: "EF9393",
+      },
+    ],
   },
   {
     name: "Peach Sea",
-    colors: ["#E6AE8C", "#A8CECF"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#E6AE8C",
+      },
+      {
+        color: "#A8CECF",
+      },
+    ],
   },
   {
     name: "Abbas",
-    colors: ["#00fff0", "#0083fe"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#00fff0",
+      },
+      {
+        color: "#0083fe",
+      },
+    ],
   },
   {
     name: "Winter Woods",
-    colors: ["#333333", "#a2ab58", "#A43931"]
+    colorCategory: "black",
+    colors: [
+      {
+        color: "#333333",
+      },
+      {
+        color: "#a2ab58",
+      },
+      {
+        color: "#A43931",
+      },
+    ],
   },
   {
     name: "Ameena",
-    colors: ["#0c0c6d", "#de512b", "#98d0c1", "#5bb226", "#023c0d"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#0c0c6d",
+      },
+      {
+        color: "#de512b",
+      },
+      {
+        color: "#98d0c1",
+      },
+      {
+        color: "#5bb226",
+      },
+      {
+        color: "#023c0d",
+      },
+    ],
   },
   {
     name: "Emerald Sea",
-    colors: ["#05386b", "#5cdb95"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#05386b",
+      },
+      {
+        color: "#5cdb95",
+      },
+    ],
   },
   {
     name: "Bleem",
-    colors: ["#4284DB", "#29EAC4"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#4284DB",
+      },
+      {
+        color: "#29EAC4",
+      },
+    ],
   },
   {
     name: "Coffee Gold",
-    colors: ["#554023", "#c99846"]
+    colorCategory: "brown",
+    colors: [
+      {
+        color: "#554023",
+      },
+      {
+        color: "#c99846",
+      },
+    ],
   },
   {
     name: "Compass",
-    colors: ["#516b8b", "#056b3b"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#516b8b",
+      },
+      {
+        color: "#056b3b",
+      },
+    ],
   },
   {
     name: "Andreuzza's",
-    colors: ["#D70652", "#FF025E"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#D70652",
+      },
+      {
+        color: "#FF025E",
+      },
+    ],
   },
   {
     name: "Moonwalker",
-    colors: ["#152331", "#000000"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#152331",
+      },
+      {
+        color: "#000000",
+      },
+    ],
   },
   {
     name: "Whinehouse",
-    colors: ["#f7f7f7", "#b9a0a0", "#794747", "#4e2020", "#111111"]
+    colorCategory: "white",
+    colors: [
+      {
+        color: "#f7f7f7",
+      },
+      {
+        color: "#b9a0a0",
+      },
+      {
+        color: "#794747",
+      },
+      {
+        color: "#4e2020",
+      },
+      {
+        color: "#111111",
+      },
+    ],
   },
   {
     name: "Hyper Blue",
-    colors: ["#59CDE9", "#0A2A88"]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#59CDE9",
+      },
+      {
+        color: "#0A2A88",
+      },
+    ],
   },
   {
     name: "Racker",
-    colors: ["#EB0000", "#95008A", "#3300FC"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#EB0000",
+      },
+      {
+        color: "#95008A",
+      },
+      {
+        color: "#3300FC",
+      },
+    ],
   },
   {
     name: "After the Rain",
-    colors: ["#ff75c3", "#ffa647", "#ffe83f", "#9fff5b", "#70e2ff", "#cd93ff"]
+    colorCategory: "red",
+    colors: [
+      {
+        color: "#ff75c3",
+      },
+      {
+        color: "#ffa647",
+      },
+      {
+        color: "#ffe83f",
+      },
+      {
+        color: "#9fff5b",
+      },
+      {
+        color: "#70e2ff",
+      },
+      {
+        color: "#cd93ff",
+      },
+    ],
   },
   {
     name: "Neon Green",
-    colors: ["#81ff8a", "#64965e"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#81ff8a",
+      },
+      {
+        color: "#64965e",
+      },
+    ],
   },
   {
     name: "Dusty Grass",
-    colors: ["#d4fc79", "#96e6a1"]
+    colorCategory: "green",
+    colors: [
+      {
+        color: "#d4fc79",
+      },
+      {
+        color: "#96e6a1",
+      },
+    ],
   },
   {
     name: "Visual Blue",
-    colors: ["#003d4d", "#00c996"]
-  }
-]
+    colorCategory: "blue",
+    colors: [
+      {
+        color: "#003d4d",
+      },
+      {
+        color: "#00c996",
+      },
+    ],
+  },
+];
 
-export default gradientsArray
+ export default newGradientsArray;

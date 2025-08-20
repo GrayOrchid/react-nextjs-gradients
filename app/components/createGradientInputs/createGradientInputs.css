@@ -1,0 +1,42 @@
+.create-gradient-inputs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+  max-height: 300px; 
+  overflow-y: auto; 
+  padding-right: 10px; 
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.create-gradient-inputs-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.create-gradient-inputs-list::-webkit-scrollbar-thumb {
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+.create-gradient-inputs-list::-webkit-scrollbar-track {
+  border-radius: 4px;
+}
+
+.create-gradient-inputs-list--item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.create-gradient-inputs-list--item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+.create-gradient-inputs-list--item-remove{
+  cursor: pointer;
+  color: white;
+}

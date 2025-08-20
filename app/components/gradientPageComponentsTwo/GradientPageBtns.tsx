@@ -12,10 +12,11 @@ interface GradientPageInfoProps {
     deg: any,
     setDeg: Function
     showCircularInput: boolean
-    setShowCircularInput: Function
+    setShowCircularInput: Function,
+    mappingColors: any
 }
 
-export default function GradientPageBtns({ setDeg, deg, gradient, setShowCircularInput, showCircularInput }: GradientPageInfoProps) {
+export default function GradientPageBtns({ setDeg, deg, gradient, setShowCircularInput, showCircularInput, mappingColors }: GradientPageInfoProps) {
     const { name, colors } = gradient
     const dispatch = useDispatch()
     const isAdded = useCheckIsAdded({ gradient });
@@ -23,7 +24,7 @@ export default function GradientPageBtns({ setDeg, deg, gradient, setShowCircula
     return (
         <div className='gradient-page-btns'>
             <div className="gradient-page-btns__content">
-                <FaCopy className='gradient-page-btns__icon' onClick={() => dispatch(copyText(`background: linear-gradient(${deg}deg,${colors})`))} />
+                <FaCopy className='gradient-page-btns__icon' onClick={() => dispatch(copyText(`background: linear-gradient(${deg}deg,${mappingColors})`))} />
                 {isAdded ?
                     <FaX className='gradient-page-btns__icon' onClick={() => dispatch(removeGradient(name))} />
                     :
@@ -32,7 +33,7 @@ export default function GradientPageBtns({ setDeg, deg, gradient, setShowCircula
                 <FaEye className='gradient-page-btns__icon' onClick={() => setShowCircularInput(!showCircularInput)} />
                 <FaArrowRotateLeft className='gradient-page-btns__icon' onClick={() => setDeg((deg - 90 + 360) % 360)} />
                 <FaArrowRotateRight className='gradient-page-btns__icon' onClick={() => setDeg((deg + 90 + 360) % 360)} />
-                <CssCode deg={deg} currentGradient={gradient} />
+                <CssCode deg={deg} currentGradient={gradient} mappingColors={mappingColors} />
             </div>
         </div>
     )

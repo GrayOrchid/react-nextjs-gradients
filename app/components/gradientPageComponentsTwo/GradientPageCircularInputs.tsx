@@ -5,13 +5,15 @@ import { motion, AnimatePresence } from "framer-motion"
 interface GradientPageCircularInputProps {
     deg: number,
     setDeg: (value: number) => void,
-    colors: string[]
-    showCircularInput: boolean
+    colors: any
+    showCircularInput: boolean,
+    arcBackgroundColor:any,
+    arcColor:any
 }
 
 
 
-export default function GradientPageCircularInput({ deg, setDeg, colors, showCircularInput }: GradientPageCircularInputProps) {
+export default function GradientPageCircularInput({ deg, setDeg, colors, showCircularInput ,arcColor,arcBackgroundColor}: GradientPageCircularInputProps) {
     return (
         <AnimatePresence>
             {showCircularInput && (
@@ -28,7 +30,7 @@ export default function GradientPageCircularInput({ deg, setDeg, colors, showCir
                         maxValue={361}
                         startAngle={1}
                         endAngle={360}
-                        arcBackgroundColor={colors[0]}
+                        arcBackgroundColor={arcColor}
                         angleType={{
                             direction: "cw",
                             axis: "-y"
@@ -37,7 +39,7 @@ export default function GradientPageCircularInput({ deg, setDeg, colors, showCir
                             value: deg,
                             onChange: v => setDeg(Math.floor(v))
                         }}
-                        arcColor={colors[1]}
+                        arcColor={arcBackgroundColor}
                     />
                     <h1 className="circular-slider__deg">{deg} deg</h1>
                 </motion.div>

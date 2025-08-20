@@ -1,0 +1,59 @@
+.create-gradient-page {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.create-gradient-page--content {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    width: 350px;
+    position: relative;
+    height: 700px;
+
+}
+
+.create-gradient-page--interface {
+    margin-top: 40px;
+}
+
+.create-gradient-page--add-btn {
+    margin-bottom: 5px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.create-gradient-page--add-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.create-gradient-page--add-btn:active {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.create-gradient-page--content-name{
+    background-color: transparent;
+    width: 90%;
+    /* margin: 1rem; */
+    padding: 10px;
+    font-size: 30px;
+    outline: none;
+    border: none;
+    color: white;
+}

@@ -1,7 +1,11 @@
 
 export interface Gradient {
     name: string;
-    colors: string[];
+    colorCategory?: string;
+    colors: {
+        color: string;
+        percent?: any;
+    }[];
 }
 export interface Navigation {
     text: string,
